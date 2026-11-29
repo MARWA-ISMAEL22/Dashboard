@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 45,
+    "stock": 32,
+    "rating": 4.6,
+    "description": "Over-ear Bluetooth headphones with 30 hours of battery life."
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 60,
+    "stock": 8,
+    "rating": 4.8,
+    "description": "Compact keyboard with tactile switches and white backlight."
+  },
+  {
+    "id": 3,
+    "name": "USB-C Charger 65W",
+    "category": "Electronics",
+    "price": 22.5,
+    "stock": 54,
+    "rating": 4.3,
+    "description": "Fast charger for laptops and phones, with a 2 m cable."
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 89,
+    "stock": 5,
+    "rating": 4.1,
+    "description": "Fitness tracking, heart rate and notifications on your wrist."
+  },
+  {
+    "id": 5,
+    "name": "Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 12,
+    "stock": 120,
+    "rating": 4.4,
+    "description": "Soft everyday T-shirt, 100% cotton, available in six colours."
+  },
+  {
+    "id": 6,
+    "name": "Denim Jacket",
+    "category": "Clothing",
+    "price": 38,
+    "stock": 14,
+    "rating": 4.5,
+    "description": "Classic blue denim jacket with a regular fit."
+  },
+  {
+    "id": 7,
+    "name": "Running Shoes",
+    "category": "Clothing",
+    "price": 55,
+    "stock": 9,
+    "rating": 4.7,
+    "description": "Lightweight shoes with a cushioned sole for daily runs."
+  },
+  {
+    "id": 8,
+    "name": "Ceramic Mug Set",
+    "category": "Home",
+    "price": 18,
+    "stock": 40,
+    "rating": 4.2,
+    "description": "Set of four hand-glazed mugs, dishwasher safe."
+  },
+  {
+    "id": 9,
+    "name": "Desk Lamp",
+    "category": "Home",
+    "price": 25,
+    "stock": 27,
+    "rating": 4.5,
+    "description": "Adjustable LED lamp with three brightness levels."
+  },
+  {
+    "id": 10,
+    "name": "Scented Candle",
+    "category": "Home",
+    "price": 9.5,
+    "stock": 3,
+    "rating": 4,
+    "description": "Vanilla and amber candle with a 40-hour burn time."
+  },
+  {
+    "id": 11,
+    "name": "Face Moisturizer",
+    "category": "Beauty",
+    "price": 16,
+    "stock": 46,
+    "rating": 4.6,
+    "description": "Light daily moisturizer for all skin types, 50 ml."
+  },
+  {
+    "id": 12,
+    "name": "Perfume 50ml",
+    "category": "Beauty",
+    "price": 42,
+    "stock": 11,
+    "rating": 4.3,
+    "description": "Fresh citrus fragrance with a warm woody base."
+  }
+]

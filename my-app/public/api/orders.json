@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1001,
+    "customer": "Lina Haddad",
+    "date": "2026-11-02",
+    "status": "Delivered",
+    "items": [
+      {
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "price": 45
+      },
+      {
+        "name": "Cotton T-Shirt",
+        "qty": 2,
+        "price": 12
+      }
+    ],
+    "total": 69
+  },
+  {
+    "id": 1002,
+    "customer": "Omar Khalil",
+    "date": "2026-11-03",
+    "status": "Delivered",
+    "items": [
+      {
+        "name": "Mechanical Keyboard",
+        "qty": 1,
+        "price": 60
+      }
+    ],
+    "total": 60
+  },
+  {
+    "id": 1003,
+    "customer": "Sara Nasser",
+    "date": "2026-11-05",
+    "status": "Delivered",
+    "items": [
+      {
+        "name": "Ceramic Mug Set",
+        "qty": 1,
+        "price": 18
+      },
+      {
+        "name": "Scented Candle",
+        "qty": 2,
+        "price": 9.5
+      }
+    ],
+    "total": 37
+  },
+  {
+    "id": 1004,
+    "customer": "Yousef Saleh",
+    "date": "2026-11-06",
+    "status": "Cancelled",
+    "items": [
+      {
+        "name": "Smart Watch",
+        "qty": 1,
+        "price": 89
+      }
+    ],
+    "total": 89
+  },
+  {
+    "id": 1005,
+    "customer": "Rana Odeh",
+    "date": "2026-11-08",
+    "status": "Delivered",
+    "items": [
+      {
+        "name": "Face Moisturizer",
+        "qty": 2,
+        "price": 16
+      },
+      {
+        "name": "Perfume 50ml",
+        "qty": 1,
+        "price": 42
+      }
+    ],
+    "total": 74
+  },
+  {
+    "id": 1006,
+    "customer": "Kareem Aziz",
+    "date": "2026-11-10",
+    "status": "Shipped",
+    "items": [
+      {
+        "name": "Running Shoes",
+        "qty": 1,
+        "price": 55
+      },
+      {
+        "name": "Cotton T-Shirt",
+        "qty": 1,
+        "price": 12
+      }
+    ],
+    "total": 67
+  },
+  {
+    "id": 1007,
+    "customer": "Dana Mansour",
+    "date": "2026-11-11",
+    "status": "Delivered",
+    "items": [
+      {
+        "name": "Desk Lamp",
+        "qty": 2,
+        "price": 25
+      }
+    ],
+    "total": 50
+  },
+  {
+    "id": 1008,
+    "customer": "Tariq Hamdan",
+    "date": "2026-11-13",
+    "status": "Shipped",
+    "items": [
+      {
+        "name": "USB-C Charger 65W",
+        "qty": 2,
+        "price": 22.5
+      },
+      {
+        "name": "Wireless Headphones",
+        "qty": 1,
+        "price": 45
+      }
+    ],
+    "total": 90
+  },
+  {
+    "id": 1009,
+    "customer": "Maya Qasem",
+    "date": "2026-11-15",
+    "status": "Pending",
+    "items": [
+      {
+        "name": "Denim Jacket",
+        "qty": 1,
+        "price": 38
+      }
+    ],
+    "total": 38
+  },
+  {
+    "id": 1010,
+    "customer": "Hadi Barakat",
+    "date": "2026-11-16",
+    "status": "Cancelled",
+    "items": [
+      {
+        "name": "Scented Candle",
+        "qty": 3,
+        "price": 9.5
+      }
+    ],
+    "total": 28.5
+  },
+  {
+    "id": 1011,
+    "customer": "Noor Sabbagh",
+    "date": "2026-11-18",
+    "status": "Shipped",
+    "items": [
+      {
+        "name": "Perfume 50ml",
+        "qty": 1,
+        "price": 42
+      },
+      {
+        "name": "Face Moisturizer",
+        "qty": 1,
+        "price": 16
+      }
+    ],
+    "total": 58
+  },
+  {
+    "id": 1012,
+    "customer": "Zaid Tamimi",
+    "date": "2026-11-19",
+    "status": "Pending",
+    "items": [
+      {
+        "name": "Mechanical Keyboard",
+        "qty": 1,
+        "price": 60
+      },
+      {
+        "name": "USB-C Charger 65W",
+        "qty": 1,
+        "price": 22.5
+      }
+    ],
+    "total": 82.5
+  },
+  {
+    "id": 1013,
+    "customer": "Reem Jaber",
+    "date": "2026-11-20",
+    "status": "Pending",
+    "items": [
+      {
+        "name": "Ceramic Mug Set",
+        "qty": 2,
+        "price": 18
+      },
+      {
+        "name": "Desk Lamp",
+        "qty": 1,
+        "price": 25
+      }
+    ],
+    "total": 61
+  },
+  {
+    "id": 1014,
+    "customer": "Faris Awad",
+    "date": "2026-11-21",
+    "status": "Pending",
+    "items": [
+      {
+        "name": "Running Shoes",
+        "qty": 1,
+        "price": 55
+      }
+    ],
+    "total": 55
+  }
+]
