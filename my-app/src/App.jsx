@@ -31,7 +31,7 @@ function App() {
     loadData();
   }, []);
 
-  let content = <Dashboard />;
+  let content = <Dashboard products={products} orders={orders}/>;
 
   if (page === "orders") content = <Orders orders={orders} />;
   if (page === "products") content = <Products products={products} />;
