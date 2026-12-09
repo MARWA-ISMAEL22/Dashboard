@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./App.css";
+import "./responsive.css";
 import SideBar from "./Components/SideBar";
 import Dashboard from "./Pages/Dashboard";
 import Orders from "./Pages/Orders";
@@ -16,8 +17,12 @@ function App() {
   useEffect(() => {
     async function loadData() {
       try {
-        const ProductsRes = await fetch("../public/api/proudcts.json");
-        const OrdersRes = await fetch("../public/api/orders.json");
+        const ProductsRes = await fetch(
+          `${import.meta.env.BASE_URL}api/proudcts.json`,
+        );
+        const OrdersRes = await fetch(
+          `${import.meta.env.BASE_URL}api/orders.json`,
+        );
         if (!ProductsRes.ok || !OrdersRes.ok) {
           throw new Error("Request faild");
         }
