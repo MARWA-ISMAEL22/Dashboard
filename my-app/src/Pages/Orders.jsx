@@ -33,7 +33,7 @@ export default function Orders({ orders = [] }) {
 
   return (
     <div className="page">
-      <h1>Orders</h1>
+      <h1>{orders.length} Orders</h1>
 
       <div className="toolbar" aria-label="Filter orders by status">
         {statuses.map((status) => (
@@ -82,49 +82,76 @@ export default function Orders({ orders = [] }) {
         </table>
 
         {selectedOrder && (
-          <aside className="details">
-            <h2>Order #{selectedOrder.id}</h2>
+          <aside className="details order-details">
+            <div className="order-details-header">
+              <div>
+                <p className="detail-label">Order details</p>
+                <h2>#{selectedOrder.id}</h2>
+              </div>
+              <span className={statusClass(selectedOrder.status)}>
+                {selectedOrder.status}
+              </span>
+            </div>
 
-            <p>
-              <strong>Customer:</strong> {selectedOrder.customer}
-            </p>
-            <p>
-              <strong>Date:</strong> {selectedOrder.date}
-            </p>
+            <div className="order-summary">
+              <div className="summary-item">
+                <span>Customer</span>
+                <strong>{selectedOrder.customer}</strong>
+              </div>
+              <div className="summary-item">
+                <span>Order date</span>
+                <strong>{selectedOrder.date}</strong>
+              </div>
+            </div>
 
-            <h3>Items</h3>
-            <ul>
-              {selectedOrder.items.map((item, index) => (
-                <li key={`${item.name}-${index}`}>
-                  {item.name} — Qty: {item.qty} — ${item.price}
-                </li>
-              ))}
-            </ul>
+            <div className="order-items-section">
+              <div className="section-heading">
+                <h3>Items</h3>
+                <span>{selectedOrder.items.length} items</span>
+              </div>
 
-            <p className="total">Total: ${selectedOrder.total}</p>
+              <div className="order-items">
+                {selectedOrder.items.map((item, index) => (
+                  <div className="order-item" key={`${item.name}-${index}`}>
+                    <div className="order-item-info">
+                      <strong>{item.name}</strong>
+                      <span>
+                        Qty: {item.qty} × ${item.price}
+                      </span>
+                    </div>
+                    <strong>${(item.qty * item.price).toFixed(2)}</strong>
+                  </div>
+                ))}
+              </div>
+            </div>
 
-            <label htmlFor="order-status">
-              <strong>Status</strong>
-            </label>
-            <select
-              id="order-status"
-              className="select"
-              value={selectedOrder.status}
-              onChange={(event) => changeOrderStatus(event.target.value)}
-            >
-              {statusOptions.map((status) => (
-                <option key={status} value={status}>
-                  {status}
-                </option>
-              ))}
-            </select>
+            <div className="order-total-row">
+              <span>Total</span>
+              <strong>${selectedOrder.total.toFixed(2)}</strong>
+            </div>
+
+            <div className="order-status-field">
+              <label htmlFor="order-status">Order status</label>
+              <select
+                id="order-status"
+                className="select"
+                value={selectedOrder.status}
+                onChange={(event) => changeOrderStatus(event.target.value)}
+              >
+                {statusOptions.map((status) => (
+                  <option key={status} value={status}>
+                    {status}
+                  </option>
+                ))}
+              </select>
+            </div>
 
             <button
               type="button"
               className="close-btn"
               onClick={() => setSelectedOrderId(null)}
             >
-              Close
+              Close details
             </button>
           </aside>
         )}

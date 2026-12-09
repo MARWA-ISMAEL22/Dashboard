@@ -4,6 +4,7 @@ import SideBar from "./Components/SideBar";
 import Dashboard from "./Pages/Dashboard";
 import Orders from "./Pages/Orders";
 import Products from "./Pages/Products";
+import Customers from "./Pages/Customers";
 
 function App() {
   const [page, setPage] = useState("dashboard");
@@ -24,23 +25,45 @@ function App() {
         setOrders(await OrdersRes.json());
       } catch (err) {
         console.error(err);
-        setError("could not get data");
+        setError("Could not get data");
       }
       setLoading(false);
     }
     loadData();
   }, []);
 
-  let content = <Dashboard products={products} orders={orders}/>;
+  let content = <Dashboard products={products} orders={orders} />;
 
   if (page === "orders") content = <Orders orders={orders} />;
   if (page === "products") content = <Products products={products} />;
+  if (page === "customers") content = <Customers orders={orders} />;
   if (error) content = <p className="message error">{error}</p>;
-  if (loading) content = <p className="message">Loading...</p>;
+  if (loading)
+    content = (
+      <p className="message loading-message">
+        <span className="loader" /> Loading...
+      </p>
+    );
+
+  const pageTitles = {
+    dashboard: "Dashboard",
+    products: "Products",
+    orders: "Orders",
+    customers: "Customers",
+  };
+
   return (
     <div className="app">
       <SideBar page={page} setPage={setPage} />
-      <main className="main">{content}</main>
+      <main className="main">
+        <header className="topbar">
+          <div>
+            <p className="eyebrow">Shop management</p>
+            <p className="topbar-title">{pageTitles[page]}</p>
+          </div>
+        </header>
+        <div className="page-content">{content}</div>
+      </main>
     </div>
   );
 }
